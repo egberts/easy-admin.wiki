@@ -242,3 +242,52 @@ Total files      : 163
 File missing     :       2
 Skipped files    :       3
 ```
+
+# `490-net-ssh-server.sh`
+```console
+$ sudo ./490-net-ssh-server.sh 
+[sudo] password for johndoe: 
+Setting up OpenSSH daemon configuration file(s)
+
+This host has no direct root login (only sudo)
+
+Creating build/etc/ssh/sshd_config ...
+/home/johndoe/work/github/easy-admin/490-net-ssh /home/johndoe/work/github/easy-admin/490-net-ssh
+/home/johndoe/work/github/easy-admin/490-net-ssh
+Checking sshd_config syntax ...
+build/etc/ssh/sshd_config passes syntax-checker.
+
+User root cannot access this SSH server here.
+NOTICE: You probably want to re-run this script but as non-root.
+SSH key group ID found: ssh_keys in /etc/group
+
+Done.
+
+```
+
+# `491-net-ssh-client.sh`
+```console
+$ bash 491-net-ssh-client.sh 
+Creating SSH client configuration files...
+
+Check the OpenSSH client for appropriate file permission settings
+
+Creating subdirectories to build ...
+Creating file permission script in build/file-settings-openssh-client.sh ...
+Creating build/ssh_config.build-test-only ...
+Creating build/etc/ssh/ssh_config ...
+Checking build/etc/ssh/ssh_config for any syntax error ...
+Passes syntax checks.
+
+User johndoe has access to this hosts SSH server
+User johndoe has access to this hosts SSH server
+Only these users can use 'ssh' tools: 'johndoe
+sshd
+sshd,johndoe'
+
+If you have non-root apps that also uses '/usr/bin/ssh', then add that user
+to the 'ssh' supplemental group; run:
+  usermod -a -G ssh <username>
+
+Done.
+```
