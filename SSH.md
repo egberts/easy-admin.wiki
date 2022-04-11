@@ -1,3 +1,4 @@
+The following sections are some of the outputs of SSH-related script files.
 
 # `499-net-ssh-config-check.sh`
 
@@ -244,6 +245,9 @@ Skipped files    :       3
 ```
 
 # `490-net-ssh-server.sh`
+SSH Server script generates all the script settings needed for most flexible SSH connections by `ssh` tool.
+
+All settings are located under `build/` subdirectory.  (This can be changed using `-b /` for direct install).
 ```console
 $ sudo ./490-net-ssh-server.sh 
 [sudo] password for johndoe: 
@@ -266,6 +270,9 @@ Done.
 ```
 
 # `491-net-ssh-client.sh`
+SSH Client script generates all the script settings needed for most flexible SSH connections by `ssh` tool.
+
+All settings are located under `build/` subdirectory.  (This can be changed using `-b /` for direct install).
 ```console
 $ bash 491-net-ssh-client.sh 
 Creating SSH client configuration files...
