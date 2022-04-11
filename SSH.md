@@ -9,7 +9,7 @@ $ cd work
 $ gh repo clone egberts/easy-admin
 $ cd easy-admin/490-net-ssh
 $ sudo ./499-net-ssh-config-check.sh -b /
-[sudo] password for wolfe: 
+[sudo] password for johndoe: 
 Checking security of OpenSSH configs
 
 Checking against BUILDROOT=/ directory ...
