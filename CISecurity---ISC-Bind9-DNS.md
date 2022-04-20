@@ -1,3 +1,10 @@
+A passive-checking of proper file permission and file ownership of all known directories and files used by `named` and `rndc`.
+
+```console
+$ cd easy-admin/100-cisecurity
+$ ./500-cis-dns-bind-dirs.sh
+```
+
 An example output of `500-cis-dns-bind-dirs.sh`
 ```
 Checking file permissions/ownership/security-context for ISC Bind9
